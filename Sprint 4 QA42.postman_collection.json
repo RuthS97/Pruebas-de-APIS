@@ -1,0 +1,27 @@
+{
+	"info": {
+		"_postman_id": "87a5fb03-6d6e-4450-b6f2-fa5aac6436b5",
+		"name": "Sprint 4 QA42",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48213660",
+		"_collection_link": "https://ruthsanchez882-3169086.postman.co/workspace/Ruth-Sanchez's-Workspace~c5b52c2d-2895-422c-828e-4b6f82935f50/collection/48213660-87a5fb03-6d6e-4450-b6f2-fa5aac6436b5?action=share&source=collection_link&creator=48213660"
+	},
+	"item": [
+		{
+			"name": "KITS",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Order and Go",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
